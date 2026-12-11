@@ -532,7 +532,7 @@ L'assistant Claude (Anthropic) a été utilisé pour :
 
 - expliquer les notions (modèle manager/agent, OID, community) au fil du TP ;
 - guider pas à pas la mise en place et le dépannage (notamment le routage asymétrique et les erreurs de validation dans LibreNMS) ;
-- mettre en forme la partie pratique de ce wiki, décrire le contenu des captures d'écran et rédiger leur analyse (sections 6 et 8.2).
+- mettre en forme la partie pratique de ce wiki.
 
 Les manipulations et les captures d'écran sont celles des étudiants.
 
